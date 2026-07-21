@@ -1,8 +1,11 @@
 # 💫 About Me:
-Full stack software engineer - focused on web development.
-Developed programs to support my work in Social Prescribing, including an online exercise library for seniors, and a tool that tailors suggestions to support patients on a waiting list for an appointment: signposting to local services for Mental Health, Housing, Benefits and Social Groups. 
-
-I am currently taking on clients for web development!! For more info see my Website: https://joemccarthy.netlify.app/
+Full-Stack Developer with commercial experience building React and TypeScript web
+applications from concept to deployment. Experienced developing responsive user
+interfaces, REST APIs and user-focused features while collaborating with clients and
+stakeholders to deliver practical solutions. Alongside my software engineering experience, I
+hold an MSc in Sport, Health and Exercise Sciences and have built health and fitness
+applications, giving me a genuine interest in creating technology that helps people improve
+their wellbeing.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/joe-mccarthy-199a08159/) 
